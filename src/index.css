@@ -1,0 +1,16 @@
+@import "katex/dist/katex.min.css";
+@tailwind base; @tailwind components; @tailwind utilities;
+html, body, #root { height: 100%; }
+body { @apply bg-bg text-ink font-sans antialiased; }
+:focus-visible { outline: 2px solid #8B7CFF; outline-offset: 2px; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-medium transition disabled:opacity-50; }
+.btn-primary { @apply btn bg-accent text-bg hover:bg-accent2; }
+.btn-ghost { @apply btn text-muted hover:bg-elevated hover:text-ink; }
+.input { @apply w-full rounded-xl border border-line bg-bg2 px-3.5 py-2.5 text-sm text-ink placeholder:text-muted focus:border-accent focus:outline-none; }
+.prose-s p { @apply my-2 leading-relaxed; }
+.prose-s ul { @apply my-2 list-disc pl-5; } .prose-s ol { @apply my-2 list-decimal pl-5; }
+.prose-s pre { @apply my-3 overflow-x-auto rounded-xl bg-bg p-3 text-sm; }
+.prose-s code { @apply rounded bg-bg px-1 py-0.5 text-[13px]; }
+.prose-s pre code { @apply bg-transparent p-0; }
+.prose-s h1,.prose-s h2,.prose-s h3 { @apply mt-4 mb-2 font-semibold; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
